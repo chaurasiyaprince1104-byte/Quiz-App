@@ -32,7 +32,7 @@ A beginner-friendly multiple-choice quiz app built with **HTML, CSS and JavaScri
 js-quiz-app/
 ├── index.html
 ├── style.css
-├── app.js
+├── script.js
 └── README.md
 ```
 
@@ -85,7 +85,7 @@ The `answer` must match one of the options exactly.
 ## Author
 
 **Prince Chaurasiya**
-GitHub: [@TUMHARA-USERNAME](https://github.com/chaurasiyaprince1104-byte/Quiz-App.git)
+GitHub:https://github.com/chaurasiyaprince1104-byte/Quiz-App.git
 
 ## License
 
